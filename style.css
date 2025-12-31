@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.screen {
+    height: 120vh;
+    width: 100%;
+    background-image: url(./Assets/chair-elegant-dark-background.png);
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    position: relative;
+    height: auto;
+    width: 80%;
+    background-image: url(./Assets/texture-gray-painted-wall-texture.webp);
+    background-position: center;
+    background-size: cover;
+    z-index: 0;
+}
+
+
+.container::before {
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: #c8c0abc3;
+    z-index: -1;
+
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 17rem;
+    align-items: center;
+    padding: 20px 20px;
+    border-bottom: 1px solid gray;
+    color: #6D6D66;
+}
+
+.logo {
+
+    font-size: 6px;
+    font-weight: bold;
+
+    sup {
+        font-size: 6px;
+    }
+}
+
+.link {
+
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    right: 30px;
+
+    a {
+        color: #6D6D66;
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 600;
+    }
+}
+
+.login {
+
+    display: flex;
+    gap: 10px;
+
+    a {
+        color: #6D6D66;
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 600;
+    }
+}
+
+.title {
+    padding: 0px 20px;
+
+    h1 {
+        text-align: center;
+        font-size: 9rem;
+        letter-spacing: -10px;
+    }
+}
+
+.title .foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 0px 20px 20px;
+
+    p {
+        font-size: 11px;
+        font-weight: bold;
+        color: #6D6D66;
+    }
+}
+
+.furniture-img {
+    height: 45%;
+    width: 100%;
+    background-image: url(./Assets/Dining.png);
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+
+    img {
+        height: 100%;
+        width: 100%;
+        z-index: 2;
+
+    }
+
+}
+
+.content {
+    width: 100%;
+    display: flex;
+    padding: 20px;
+    padding-right: 30px;
+    justify-content: space-between;
+    /* align-items: center; */
+    gap: 20px;
+
+    p {
+        font-size: 13px;
+
+    }
+}
+
+.collection-of-adam-merlic {
+    width: 60%;
+
+    h1 {
+        font-size: 32px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: bold;
+        letter-spacing: -1px;
+        color: #2B2928;
+
+    }
+
+    span {
+        color: #6D6D66;
+    }
+
+    p {
+        font-size: 13px;
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+        margin-top: 20px;
+        color: #2B2928;
+    }
+
+}
+
+.desciption {
+    width: 20%;
+    margin-right: 50px;
+
+}
+
+.date {
+    text-align: right;
+    font-size: 22px;
+
+    hr {
+        border: 1px solid #2B2928;
+        width: 100%;
+    }
+
+    p2 {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 13px;
+        position: relative;
+        top: 30px;
+        right: -4px;
+        color: #6D6D66;
+    }
+}
